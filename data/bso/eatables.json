@@ -94,6 +94,12 @@
 		"raw": null
 	},
 	{
+		"name": "Cooked t-bone steak",
+		"id": 33109,
+		"raw": 33106,
+		"heal_amount": 9
+	},
+	{
 		"name": "Curry",
 		"id": 2011,
 		"heal_amount": 19,
