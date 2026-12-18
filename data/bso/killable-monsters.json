@@ -219,6 +219,7 @@
 		"respawn_time": 500,
 		"required_quests": [9],
 		"qp_required": 100,
+		"difficulty_rating": 4,
 		"death_props": {
 			"hardness": 0.2,
 			"steepness": 0.99
@@ -314,6 +315,26 @@
 			{
 				"items": [
 					{
+						"boost_percent": 7,
+						"item_id": 31097
+					},
+					{
+						"boost_percent": 7,
+						"item_id": 31095
+					},
+					{
+						"boost_percent": 7,
+						"item_id": 31094
+					},
+					{
+						"boost_percent": 7,
+						"item_id": 31091
+					},
+					{
+						"boost_percent": 5,
+						"item_id": 31088
+					},
+					{
 						"boost_percent": 5,
 						"item_id": 13239
 					}
@@ -349,7 +370,7 @@
 			"defence": 65,
 			"hitpoints": 65
 		},
-		"attack_style_to_use": "attack_slash",
+		"attack_style_to_use": "attack_crush",
 		"attack_styles_used": ["attack_magic"],
 		"default_attack_styles": ["attack"],
 		"heal_amount_needed": 400,
@@ -573,12 +594,32 @@
 			{
 				"items": [
 					{
+						"boost_percent": 3,
+						"item_id": 31097
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 31095
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 31094
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 31091
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 31088
+					},
+					{
 						"boost_percent": 2,
 						"item_id": 13239
 					}
 				],
 				"gear_setup": "melee",
-				"required": true
+				"required": false
 			}
 		],
 		"item_in_bank_boosts": [
@@ -1029,7 +1070,8 @@
 				"1409": 5,
 				"24423": 7,
 				"27275": 10,
-				"28583": 6
+				"28583": 6,
+				"31113": 15
 			},
 			{
 				"24738": 7
@@ -1371,6 +1413,29 @@
 		"heal_amount_needed": 85,
 		"attack_style_to_use": "attack_slash",
 		"attack_styles_used": ["attack_slash"]
+	},
+	{
+		"id": 15627,
+		"name": "Brutus",
+		"time_to_finish": 25000,
+		"respawn_time": 21600,
+		"required_quests": [20],
+		"qp_required": 0,
+		"difficulty_rating": 1,
+		"can_cannon": false,
+		"notify_drops": ["Beef"],
+		"uniques": ["Beef", "Bottomless milk bucket (empty)", "Cow slippers", "Mooleta"],
+		"default_attack_styles": ["attack"],
+		"custom_monster_hp": 58,
+		"combat_xp_multiplier": 2,
+		"heal_amount_needed": 10,
+		"attack_style_to_use": "attack_slash",
+		"attack_styles_used": ["attack_crush"],
+		"item_in_bank_boosts": [
+			{
+				"33103": 15
+			}
+		]
 	},
 	{
 		"id": 8195,
@@ -2403,7 +2468,12 @@
 		"item_in_bank_boosts": [
 			{
 				"2577": 3,
-				"13237": 5
+				"13237": 5,
+				"31088": 5,
+				"31092": 7,
+				"31094": 7,
+				"31096": 7,
+				"31097": 7
 			},
 			{
 				"11785": 5,
@@ -2552,11 +2622,32 @@
 			{
 				"items": [
 					{
+						"boost_percent": 2,
+						"item_id": 31097
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 31095
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 31094
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 31091
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 31088
+					},
+					{
 						"boost_percent": 1,
 						"item_id": 13239
 					}
 				],
-				"gear_setup": "melee"
+				"gear_setup": "melee",
+				"required": false
 			}
 		],
 		"degradeable_item_usage": [
@@ -3000,6 +3091,14 @@
 		"wildy_multi": true
 	},
 	{
+		"id": 512,
+		"name": "Dark wizard",
+		"time_to_finish": 15000,
+		"wildy": false,
+		"difficulty_rating": 1,
+		"qp_required": 0
+	},
+	{
 		"id": 3021,
 		"name": "Deadly red spider",
 		"time_to_finish": 24000,
@@ -3018,6 +3117,108 @@
 		"wildy": false,
 		"difficulty_rating": 3,
 		"qp_required": 111
+	},
+	{
+		"id": 15628,
+		"name": "Demonic Brutus",
+		"time_to_finish": 573000,
+		"respawn_time": 21600,
+		"required_quests": [20, 1],
+		"qp_required": 0,
+		"difficulty_rating": 9,
+		"can_cannon": false,
+		"notify_drops": ["Beef"],
+		"uniques": ["Beef", "Brutus slippers"],
+		"default_attack_styles": ["attack"],
+		"custom_monster_hp": 1237,
+		"heal_amount_needed": 300,
+		"minimum_heal_amount": 20,
+		"attack_style_to_use": "attack_slash",
+		"attack_styles_used": ["attack_crush", "attack_magic", "attack_ranged"],
+		"level_requirements": {
+			"attack": 75,
+			"strength": 75,
+			"defence": 75,
+			"hitpoints": 75,
+			"prayer": 43
+		},
+		"death_props": {
+			"hardness": 0.6,
+			"steepness": 0.99
+		},
+		"equipped_item_boosts": [
+			{
+				"gear_setup": "melee",
+				"items": [
+					{
+						"item_id": 25484,
+						"boost_percent": 20
+					},
+					{
+						"item_id": 29796,
+						"boost_percent": 15
+					},
+					{
+						"item_id": 23995,
+						"boost_percent": 10
+					},
+					{
+						"item_id": 12006,
+						"boost_percent": 7
+					},
+					{
+						"item_id": 4151,
+						"boost_percent": 5
+					},
+					{
+						"item_id": 28810,
+						"boost_percent": 3
+					}
+				]
+			},
+			{
+				"gear_setup": "melee",
+				"items": [
+					{
+						"item_id": 22322,
+						"boost_percent": 5
+					},
+					{
+						"item_id": 12954,
+						"boost_percent": 3
+					}
+				]
+			},
+			{
+				"gear_setup": "melee",
+				"items": [
+					{
+						"item_id": 29801,
+						"boost_percent": 5
+					},
+					{
+						"item_id": 19553,
+						"boost_percent": 3
+					},
+					{
+						"item_id": 6585,
+						"boost_percent": 1
+					}
+				]
+			}
+		],
+		"degradeable_item_usage": [
+			{
+				"required": false,
+				"gear_setup": "melee",
+				"items": [
+					{
+						"item_id": 22325,
+						"boost_percent": 25
+					}
+				]
+			}
+		]
 	},
 	{
 		"id": 7144,
@@ -3173,6 +3374,10 @@
 			{
 				"items": [
 					{
+						"boost_percent": 5,
+						"item_id": 31091
+					},
+					{
 						"boost_percent": 3,
 						"item_id": 13239
 					}
@@ -3276,6 +3481,10 @@
 			},
 			{
 				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 31091
+					},
 					{
 						"boost_percent": 3,
 						"item_id": 13239
@@ -5032,7 +5241,8 @@
 				"22323": 12,
 				"24423": 15,
 				"27275": 20,
-				"28583": 3
+				"28583": 3,
+				"31113": 25
 			},
 			{
 				"20724": 5
@@ -5543,6 +5753,483 @@
 		"heal_amount_needed": 17,
 		"attack_style_to_use": "attack_slash",
 		"attack_styles_used": ["attack_crush"]
+	},
+	{
+		"id": 13012,
+		"name": "Moons of Peril",
+		"time_to_finish": 720000,
+		"wildy": false,
+		"difficulty_rating": 4,
+		"notify_drops": [],
+		"qp_required": 0,
+		"required_quests": [6],
+		"equipped_item_boosts": [
+			{
+				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 432
+					},
+					{
+						"boost_percent": 5,
+						"item_id": 30750
+					},
+					{
+						"boost_percent": 4,
+						"item_id": 22326
+					},
+					{
+						"boost_percent": 4,
+						"item_id": 12931
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 24271
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 4716
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 4724
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 4745
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 4753
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 29028
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 10828
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 3751
+					}
+				],
+				"gear_setup": "melee",
+				"required": true
+			},
+			{
+				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 709
+					},
+					{
+						"boost_percent": 5,
+						"item_id": 30753
+					},
+					{
+						"boost_percent": 4,
+						"item_id": 22327
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 11832
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 4720
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 4728
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 4749
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 4757
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 10551
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 3140
+					}
+				],
+				"gear_setup": "melee",
+				"required": true
+			},
+			{
+				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 2404
+					},
+					{
+						"boost_percent": 5,
+						"item_id": 30756
+					},
+					{
+						"boost_percent": 4,
+						"item_id": 22328
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 11834
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 4722
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 4730
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 4751
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 4759
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 4087
+					}
+				],
+				"gear_setup": "melee",
+				"required": true
+			},
+			{
+				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 21295
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 6570
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 22114
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 6568
+					}
+				],
+				"gear_setup": "melee",
+				"required": true
+			},
+			{
+				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 22981
+					},
+					{
+						"boost_percent": 4,
+						"item_id": 7462
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 7461
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 7460
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 11133
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 21736
+					}
+				],
+				"gear_setup": "melee",
+				"required": true
+			},
+			{
+				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 31097
+					},
+					{
+						"boost_percent": 4,
+						"item_id": 31095
+					},
+					{
+						"boost_percent": 4,
+						"item_id": 31094
+					},
+					{
+						"boost_percent": 4,
+						"item_id": 31091
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 13239
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 28945
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 11840
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 21733
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 21643
+					}
+				],
+				"gear_setup": "melee",
+				"required": true
+			},
+			{
+				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 29801
+					},
+					{
+						"boost_percent": 4,
+						"item_id": 19553
+					},
+					{
+						"boost_percent": 4,
+						"item_id": 6585
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 1725
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 1704
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 1731
+					}
+				],
+				"gear_setup": "melee",
+				"required": true
+			},
+			{
+				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 25485
+					},
+					{
+						"boost_percent": 4,
+						"item_id": 11773
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 20657
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 30895
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 25975
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 22975
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 11772
+					}
+				],
+				"gear_setup": "melee",
+				"required": true
+			},
+			{
+				"items": [
+					{
+						"boost_percent": 2,
+						"item_id": 27544
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 22947
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 20220
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 20223
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 20226
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 20229
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 20232
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 20235
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 22945
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 22943
+					}
+				],
+				"gear_setup": "melee",
+				"required": false
+			},
+			{
+				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 22322
+					},
+					{
+						"boost_percent": 5,
+						"item_id": 11283
+					},
+					{
+						"boost_percent": 4,
+						"item_id": 12954
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 6524
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 8850
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 12831
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 1187
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 23991
+					},
+					{
+						"boost_percent": 1,
+						"item_id": 1201
+					}
+				],
+				"gear_setup": "melee",
+				"required": false
+			}
+		],
+		"item_in_bank_boosts": [
+			{
+				"4151": 1,
+				"11889": 2,
+				"13265": 2,
+				"21009": 1,
+				"22324": 4,
+				"22731": 1,
+				"23995": 3,
+				"25484": 5,
+				"26219": 2,
+				"27690": 2,
+				"28810": 1,
+				"29796": 3,
+				"30955": 1
+			},
+			{
+				"4747": 1,
+				"11889": 2,
+				"13263": 2,
+				"23528": 1,
+				"24417": 3,
+				"25484": 3,
+				"27657": 2,
+				"28810": 1,
+				"28997": 5,
+				"29889": 4
+			},
+			{
+				"4151": 2,
+				"4587": 1,
+				"11889": 1,
+				"12006": 2,
+				"22324": 2,
+				"23995": 3,
+				"25484": 5,
+				"28810": 1,
+				"29084": 2,
+				"29796": 4,
+				"30955": 1
+			},
+			{
+				"1215": 2,
+				"1434": 2,
+				"13265": 2,
+				"13652": 4,
+				"23987": 5,
+				"27690": 5,
+				"29577": 2
+			}
+		],
+		"degradeable_item_usage": [
+			{
+				"required": false,
+				"gear_setup": "melee",
+				"items": [
+					{
+						"item_id": 22325,
+						"boost_percent": 10
+					}
+				]
+			}
+		],
+		"level_requirements": {
+			"attack": 70,
+			"strength": 70,
+			"defence": 70,
+			"prayer": 70,
+			"herblore": 66,
+			"cooking": 50,
+			"fishing": 50,
+			"hunter": 50
+		},
+		"default_attack_styles": ["attack"],
+		"disallowed_attack_styles": ["magic", "ranged"],
+		"custom_monster_hp": 1500,
+		"combat_xp_multiplier": 1.09
 	},
 	{
 		"id": 2090,
@@ -6315,6 +7002,10 @@
 				"items": [
 					{
 						"boost_percent": 5,
+						"item_id": 31106
+					},
+					{
+						"boost_percent": 3,
 						"item_id": 19544
 					}
 				],
@@ -6322,6 +7013,26 @@
 			},
 			{
 				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 31097
+					},
+					{
+						"boost_percent": 5,
+						"item_id": 31096
+					},
+					{
+						"boost_percent": 5,
+						"item_id": 31094
+					},
+					{
+						"boost_percent": 5,
+						"item_id": 31092
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 31088
+					},
 					{
 						"boost_percent": 3,
 						"item_id": 13237
@@ -6331,6 +7042,26 @@
 			},
 			{
 				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 31097
+					},
+					{
+						"boost_percent": 5,
+						"item_id": 31096
+					},
+					{
+						"boost_percent": 5,
+						"item_id": 31095
+					},
+					{
+						"boost_percent": 5,
+						"item_id": 31093
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 31088
+					},
 					{
 						"boost_percent": 3,
 						"item_id": 13235
@@ -7518,9 +8249,11 @@
 		"id": 12596,
 		"name": "Royal Titans (Branda)",
 		"time_to_finish": 150000,
-		"respawn_time": 500,
+		"respawn_time": 10000,
+		"wildy": false,
+		"difficulty_rating": 8,
 		"death_props": {
-			"hardness": 0.2,
+			"hardness": 0.1,
 			"steepness": 0.99
 		},
 		"equipped_item_boosts": [
@@ -7704,9 +8437,11 @@
 		"id": 14147,
 		"name": "Royal Titans (Eldric)",
 		"time_to_finish": 150000,
-		"respawn_time": 500,
+		"respawn_time": 10000,
+		"wildy": false,
+		"difficulty_rating": 8,
 		"death_props": {
-			"hardness": 0.2,
+			"hardness": 0.1,
 			"steepness": 0.99
 		},
 		"equipped_item_boosts": [
@@ -7890,9 +8625,11 @@
 		"id": 14148,
 		"name": "Royal Titans (sacrifice)",
 		"time_to_finish": 150000,
-		"respawn_time": 500,
+		"respawn_time": 10000,
+		"wildy": false,
+		"difficulty_rating": 8,
 		"death_props": {
-			"hardness": 0.2,
+			"hardness": 0.1,
 			"steepness": 0.99
 		},
 		"equipped_item_boosts": [
@@ -9374,7 +10111,27 @@
 			{
 				"items": [
 					{
-						"boost_percent": 2,
+						"boost_percent": 7,
+						"item_id": 31097
+					},
+					{
+						"boost_percent": 7,
+						"item_id": 31095
+					},
+					{
+						"boost_percent": 7,
+						"item_id": 31094
+					},
+					{
+						"boost_percent": 7,
+						"item_id": 31091
+					},
+					{
+						"boost_percent": 5,
+						"item_id": 31088
+					},
+					{
+						"boost_percent": 5,
 						"item_id": 13239
 					}
 				],
@@ -9479,6 +10236,10 @@
 			},
 			{
 				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 31092
+					},
 					{
 						"boost_percent": 3,
 						"item_id": 13237
@@ -9604,6 +10365,10 @@
 			{
 				"items": [
 					{
+						"boost_percent": 5,
+						"item_id": 31092
+					},
+					{
 						"boost_percent": 3,
 						"item_id": 13237
 					}
@@ -9725,6 +10490,10 @@
 			{
 				"items": [
 					{
+						"boost_percent": 5,
+						"item_id": 31106
+					},
+					{
 						"boost_percent": 3,
 						"item_id": 19544
 					}
@@ -9733,6 +10502,10 @@
 			},
 			{
 				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 31093
+					},
 					{
 						"boost_percent": 3,
 						"item_id": 13235
@@ -9873,6 +10646,10 @@
 			{
 				"items": [
 					{
+						"boost_percent": 5,
+						"item_id": 31106
+					},
+					{
 						"boost_percent": 3,
 						"item_id": 19544
 					}
@@ -9881,6 +10658,10 @@
 			},
 			{
 				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 31093
+					},
 					{
 						"boost_percent": 3,
 						"item_id": 13235
@@ -10388,6 +11169,10 @@
 			{
 				"items": [
 					{
+						"boost_percent": 5,
+						"item_id": 31091
+					},
+					{
 						"boost_percent": 3,
 						"item_id": 13239
 					}
@@ -10496,6 +11281,10 @@
 			},
 			{
 				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 31091
+					},
 					{
 						"boost_percent": 3,
 						"item_id": 13239
@@ -11413,6 +12202,14 @@
 		"attack_styles_used": ["attack_crush"]
 	},
 	{
+		"id": 330,
+		"name": "Wizard",
+		"time_to_finish": 15000,
+		"wildy": false,
+		"difficulty_rating": 1,
+		"qp_required": 0
+	},
+	{
 		"id": 106,
 		"name": "Wolf",
 		"time_to_finish": 14000,
@@ -11449,6 +12246,131 @@
 		"heal_amount_needed": 15,
 		"attack_style_to_use": "attack_slash",
 		"attack_styles_used": ["attack_slash", "attack_magic"]
+	},
+	{
+		"id": 14176,
+		"name": "Yama",
+		"time_to_finish": 337800,
+		"respawn_time": 5000,
+		"custom_monster_hp": 2500,
+		"difficulty_rating": 10,
+		"notify_drops": ["Yami"],
+		"items_required": ["Emberlight", "Purging staff"],
+		"qp_required": 115,
+		"item_in_bank_boosts": [
+			{
+				"29577": 3
+			},
+			{
+				"25975": 2
+			},
+			{
+				"11806": 5
+			},
+			{
+				"21003": 5
+			}
+		],
+		"equipped_item_boosts": [
+			{
+				"gear_setup": "melee",
+				"items": [
+					{
+						"boost_percent": 5,
+						"item_id": 29801
+					},
+					{
+						"boost_percent": 3,
+						"item_id": 19553
+					}
+				]
+			},
+			{
+				"gear_setup": "melee",
+				"items": [
+					{
+						"boost_percent": 4,
+						"item_id": 21295
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 6570
+					}
+				]
+			},
+			{
+				"gear_setup": "melee",
+				"items": [
+					{
+						"boost_percent": 4,
+						"item_id": 22981
+					},
+					{
+						"boost_percent": 2,
+						"item_id": 7462
+					}
+				]
+			}
+		],
+		"level_requirements": {
+			"prayer": 70,
+			"attack": 80,
+			"strength": 80,
+			"defence": 70,
+			"magic": 82
+		},
+		"heal_amount_needed": 700,
+		"minimum_heal_amount": 20,
+		"attack_style_to_use": "attack_slash",
+		"attack_styles_used": ["attack_slash", "attack_magic", "attack_ranged"],
+		"default_attack_styles": ["attack", "magic", "ranged"],
+		"death_props": {
+			"hardness": 0.25,
+			"steepness": 0.995
+		},
+		"poh_boosts": {
+			"pool": {
+				"ornate_rejuvenation_pool": 10,
+				"fancy_rejuvenation_pool": 10,
+				"rejuvenation_pool": 10
+			}
+		},
+		"item_cost": [
+			{
+				"item_cost": {
+					"564": 1,
+					"566": 1
+				},
+				"qty_per_minute": 0.5,
+				"is_rune_cost": true
+			},
+			{
+				"item_cost": {
+					"554": 7,
+					"566": 2
+				},
+				"qty_per_kill_range": [8, 12],
+				"is_rune_cost": true
+			},
+			{
+				"item_cost": {
+					"6685": 1
+				},
+				"qty_per_kill": 0.6
+			},
+			{
+				"item_cost": {
+					"3024": 1
+				},
+				"qty_per_kill": 0.5
+			},
+			{
+				"item_cost": {
+					"12695": 1
+				},
+				"qty_per_kill": 0.2
+			}
+		]
 	},
 	{
 		"is_custom": true,
@@ -11596,7 +12518,12 @@
 			},
 			{
 				"2577": 2,
-				"13237": 4
+				"13237": 4,
+				"31088": 4,
+				"31092": 6,
+				"31094": 6,
+				"31096": 6,
+				"31097": 6
 			},
 			{
 				"11907": 2,
@@ -11604,7 +12531,8 @@
 				"22323": 4,
 				"24423": 5,
 				"27275": 8,
-				"28583": 1
+				"28583": 1,
+				"31113": 10
 			},
 			{
 				"7462": 3

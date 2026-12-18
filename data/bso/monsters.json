@@ -1,6 +1,6 @@
 {
-	"hash": "2700eb997888a7384fc71a9f91785e56",
-	"date": "2026-08-21T21:57:12.669Z",
+	"hash": "fd5001c95565d61c92e3446ef2f2cba9",
+	"date": "2026-12-16T18:49:51.161Z",
 	"data": [
 		{
 			"id": 2,
@@ -413,6 +413,7 @@
 					"Barrows gloves": 2
 				},
 				{
+					"Eye of ayak": 15,
 					"Harmonised nightmare staff": 7,
 					"Iban's staff": 5,
 					"Tumeken's shadow": 10,
@@ -795,6 +796,27 @@
 			"items_required": ["Anti-dragon shield"],
 			"qp_required": 0,
 			"item_in_bank_boosts": [],
+			"can_barrage": false,
+			"can_chin": false,
+			"can_cannon": false,
+			"cannon_multi": false
+		},
+		{
+			"id": 15627,
+			"name": "Brutus",
+			"base_kill_time_ms": 25000,
+			"respawn_time_ms": 21600,
+			"is_wildy": false,
+			"is_slayer_only": false,
+			"can_be_pked": false,
+			"is_wildy_multi": false,
+			"items_required": [],
+			"qp_required": 0,
+			"item_in_bank_boosts": [
+				{
+					"Cowbell amulet": 15
+				}
+			],
 			"can_barrage": false,
 			"can_chin": false,
 			"can_cannon": false,
@@ -1222,6 +1244,11 @@
 			"qp_required": 1,
 			"item_in_bank_boosts": [
 				{
+					"Avernic treads": 5,
+					"Avernic treads (max)": 7,
+					"Avernic treads (pe)": 7,
+					"Avernic treads (pe)(et)": 7,
+					"Avernic treads (pr)(pe)": 7,
 					"Pegasian boots": 5,
 					"Ranger boots": 3
 				},
@@ -1619,6 +1646,22 @@
 			"cannon_multi": false
 		},
 		{
+			"id": 512,
+			"name": "Dark wizard",
+			"base_kill_time_ms": 15000,
+			"is_wildy": false,
+			"is_slayer_only": false,
+			"can_be_pked": false,
+			"is_wildy_multi": false,
+			"items_required": [],
+			"qp_required": 0,
+			"item_in_bank_boosts": [],
+			"can_barrage": false,
+			"can_chin": false,
+			"can_cannon": false,
+			"cannon_multi": false
+		},
+		{
 			"id": 3021,
 			"name": "Deadly red spider",
 			"base_kill_time_ms": 24000,
@@ -1644,6 +1687,23 @@
 			"is_wildy_multi": false,
 			"items_required": [],
 			"qp_required": 111,
+			"item_in_bank_boosts": [],
+			"can_barrage": false,
+			"can_chin": false,
+			"can_cannon": false,
+			"cannon_multi": false
+		},
+		{
+			"id": 15628,
+			"name": "Demonic Brutus",
+			"base_kill_time_ms": 573000,
+			"respawn_time_ms": 21600,
+			"is_wildy": false,
+			"is_slayer_only": false,
+			"can_be_pked": false,
+			"is_wildy_multi": false,
+			"items_required": [],
+			"qp_required": 0,
 			"item_in_bank_boosts": [],
 			"can_barrage": false,
 			"can_chin": false,
@@ -3392,6 +3452,7 @@
 			"qp_required": 0,
 			"item_in_bank_boosts": [
 				{
+					"Eye of ayak": 25,
 					"Harmonised nightmare staff": 15,
 					"Sanguinesti staff": 12,
 					"Trident of the seas": 5,
@@ -3917,6 +3978,72 @@
 			"items_required": [],
 			"qp_required": 20,
 			"item_in_bank_boosts": [],
+			"can_barrage": false,
+			"can_chin": false,
+			"can_cannon": false,
+			"cannon_multi": false
+		},
+		{
+			"id": 13012,
+			"name": "Moons of Peril",
+			"base_kill_time_ms": 720000,
+			"is_wildy": false,
+			"is_slayer_only": false,
+			"can_be_pked": false,
+			"is_wildy_multi": false,
+			"items_required": [],
+			"qp_required": 0,
+			"item_in_bank_boosts": [
+				{
+					"Abyssal dagger": 2,
+					"Abyssal whip": 1,
+					"Arkan blade": 1,
+					"Blade of saeldor": 3,
+					"Dragon hasta": 1,
+					"Dragon sword": 1,
+					"Ghrazi rapier": 4,
+					"Noxious halberd": 3,
+					"Osmumten's fang": 2,
+					"Soulreaper axe": 5,
+					"Voidwaker": 2,
+					"Zamorakian hasta": 2,
+					"Zombie axe": 1
+				},
+				{
+					"Abyssal bludgeon": 2,
+					"Dual macuahuitl": 5,
+					"Glacial temotli": 4,
+					"Inquisitor's mace": 3,
+					"Sarachnis cudgel": 1,
+					"Soulreaper axe": 3,
+					"Torag's hammers": 1,
+					"Ursine chainmace (u)": 2,
+					"Zamorakian hasta": 2,
+					"Zombie axe": 1
+				},
+				{
+					"Abyssal tentacle": 2,
+					"Abyssal whip": 2,
+					"Arkan blade": 1,
+					"Blade of saeldor": 3,
+					"Dragon scimitar": 1,
+					"Ghrazi rapier": 2,
+					"Noxious halberd": 4,
+					"Soulreaper axe": 5,
+					"Sulphur blades": 2,
+					"Zamorakian hasta": 1,
+					"Zombie axe": 1
+				},
+				{
+					"Abyssal dagger": 2,
+					"Burning claws": 2,
+					"Crystal halberd": 5,
+					"Dragon claws": 4,
+					"Dragon dagger": 2,
+					"Dragon mace": 2,
+					"Voidwaker": 5
+				}
+			],
 			"can_barrage": false,
 			"can_chin": false,
 			"can_cannon": false,
@@ -5055,7 +5182,7 @@
 			"id": 12596,
 			"name": "Royal Titans (Branda)",
 			"base_kill_time_ms": 150000,
-			"respawn_time_ms": 500,
+			"respawn_time_ms": 10000,
 			"is_wildy": false,
 			"is_slayer_only": false,
 			"can_be_pked": false,
@@ -5081,7 +5208,7 @@
 			"id": 14147,
 			"name": "Royal Titans (Eldric)",
 			"base_kill_time_ms": 150000,
-			"respawn_time_ms": 500,
+			"respawn_time_ms": 10000,
 			"is_wildy": false,
 			"is_slayer_only": false,
 			"can_be_pked": false,
@@ -5107,7 +5234,7 @@
 			"id": 14148,
 			"name": "Royal Titans (sacrifice)",
 			"base_kill_time_ms": 150000,
-			"respawn_time_ms": 500,
+			"respawn_time_ms": 10000,
 			"is_wildy": false,
 			"is_slayer_only": false,
 			"can_be_pked": false,
@@ -6682,6 +6809,22 @@
 			"cannon_multi": false
 		},
 		{
+			"id": 330,
+			"name": "Wizard",
+			"base_kill_time_ms": 15000,
+			"is_wildy": false,
+			"is_slayer_only": false,
+			"can_be_pked": false,
+			"is_wildy_multi": false,
+			"items_required": [],
+			"qp_required": 0,
+			"item_in_bank_boosts": [],
+			"can_barrage": false,
+			"can_chin": false,
+			"can_cannon": false,
+			"cannon_multi": false
+		},
+		{
 			"id": 106,
 			"name": "Wolf",
 			"base_kill_time_ms": 14000,
@@ -6724,6 +6867,36 @@
 			"items_required": ["Boots of stone"],
 			"qp_required": 0,
 			"item_in_bank_boosts": [],
+			"can_barrage": false,
+			"can_chin": false,
+			"can_cannon": false,
+			"cannon_multi": false
+		},
+		{
+			"id": 14176,
+			"name": "Yama",
+			"base_kill_time_ms": 337800,
+			"respawn_time_ms": 5000,
+			"is_wildy": false,
+			"is_slayer_only": false,
+			"can_be_pked": false,
+			"is_wildy_multi": false,
+			"items_required": ["Purging staff", "Emberlight"],
+			"qp_required": 115,
+			"item_in_bank_boosts": [
+				{
+					"Burning claws": 3
+				},
+				{
+					"Lightbearer": 2
+				},
+				{
+					"Saradomin godsword": 5
+				},
+				{
+					"Elder maul": 5
+				}
+			],
 			"can_barrage": false,
 			"can_chin": false,
 			"can_cannon": false,
@@ -6827,10 +7000,16 @@
 					"Vasa cloak": 5
 				},
 				{
+					"Avernic treads": 4,
+					"Avernic treads (max)": 6,
+					"Avernic treads (pe)": 6,
+					"Avernic treads (pe)(et)": 6,
+					"Avernic treads (pr)(pe)": 6,
 					"Pegasian boots": 4,
 					"Ranger boots": 2
 				},
 				{
+					"Eye of ayak": 10,
 					"Harmonised nightmare staff": 5,
 					"Sanguinesti staff": 4,
 					"Trident of the seas": 2,

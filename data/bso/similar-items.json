@@ -1,9 +1,5 @@
 [
 	{
-		"main_item": "3rd age jibwings",
-		"similar_items": ["3rd age jibwings", "3rd age jibwings (e)"]
-	},
-	{
 		"main_item": "Abyssal cape",
 		"similar_items": [
 			"Abyssal cape",
@@ -246,8 +242,52 @@
 		]
 	},
 	{
+		"main_item": "Avernic treads",
+		"similar_items": [
+			"Avernic treads",
+			"Avernic treads (et)",
+			"Avernic treads (max)",
+			"Avernic treads (pe)",
+			"Avernic treads (pe)(et)",
+			"Avernic treads (pr)",
+			"Avernic treads (pr)(et)",
+			"Avernic treads (pr)(pe)"
+		]
+	},
+	{
+		"main_item": "Avernic treads (et)",
+		"similar_items": [
+			"Avernic treads (et)",
+			"Avernic treads (max)",
+			"Avernic treads (pe)(et)",
+			"Avernic treads (pr)(et)"
+		]
+	},
+	{
+		"main_item": "Avernic treads (pe)",
+		"similar_items": [
+			"Avernic treads (max)",
+			"Avernic treads (pe)",
+			"Avernic treads (pe)(et)",
+			"Avernic treads (pr)(pe)"
+		]
+	},
+	{
+		"main_item": "Avernic treads (pr)",
+		"similar_items": [
+			"Avernic treads (max)",
+			"Avernic treads (pr)",
+			"Avernic treads (pr)(et)",
+			"Avernic treads (pr)(pe)"
+		]
+	},
+	{
 		"main_item": "Axe of the high sungod",
 		"similar_items": ["Axe of the high sungod", "Axe of the high sungod (xmas)"]
+	},
+	{
+		"main_item": "Bandos boots",
+		"similar_items": ["Bandos boots", "Echo boots", "Guardian boots"]
 	},
 	{
 		"main_item": "Bandos godsword",
@@ -816,6 +856,10 @@
 		"similar_items": ["Empyrean greatsabaton", "Empyrean greatsabaton (archaic)"]
 	},
 	{
+		"main_item": "Eternal boots",
+		"similar_items": ["Avernic treads", "Eternal boots"]
+	},
+	{
 		"main_item": "Facemask",
 		"similar_items": [
 			"Araxyte slayer helmet",
@@ -1160,6 +1204,10 @@
 	{
 		"main_item": "Granite maul",
 		"similar_items": ["Granite maul", "Granite maul (or)"]
+	},
+	{
+		"main_item": "Guardian boots",
+		"similar_items": ["Echo boots", "Guardian boots"]
 	},
 	{
 		"main_item": "Guthix cape",
@@ -1568,6 +1616,10 @@
 		"similar_items": ["Lydia", "Patricia"]
 	},
 	{
+		"main_item": "Pegasian boots",
+		"similar_items": ["Avernic treads", "Pegasian boots"]
+	},
+	{
 		"main_item": "Pernix body",
 		"similar_items": [
 			"Gorajan archer top",
@@ -1637,6 +1689,10 @@
 			"Prayer master cape",
 			"Prayer master cape (inverted)"
 		]
+	},
+	{
+		"main_item": "Primordial boots",
+		"similar_items": ["Avernic treads", "Primordial boots"]
 	},
 	{
 		"main_item": "Prospector boots",
@@ -2009,6 +2065,10 @@
 		]
 	},
 	{
+		"main_item": "Third age jibwings",
+		"similar_items": ["Third age jibwings", "Third age jibwings (e)"]
+	},
+	{
 		"main_item": "Tidal collector",
 		"similar_items": ["Deathly collector", "Deathly collector (i)", "Tidal collector", "Tidal collector (i)"]
 	},
@@ -2033,17 +2093,7 @@
 	},
 	{
 		"main_item": "Torva full helm",
-		"similar_items": [
-			"Empyrean greathelm",
-			"Empyrean greathelm (archaic)",
-			"Gorajan warrior helmet",
-			"Gorajan warrior helmet (Oceanic)",
-			"Gorajan warrior helmet (Primal)",
-			"Infernal slayer helmet(i)",
-			"Infernal slayer helmet(i) (ice)",
-			"Infernal slayer helmet(i) (xmas)",
-			"Torva full helm"
-		]
+		"similar_items": ["Sanguine torva full helm", "Torva full helm"]
 	},
 	{
 		"main_item": "Torva gloves",
@@ -2058,25 +2108,11 @@
 	},
 	{
 		"main_item": "Torva platebody",
-		"similar_items": [
-			"Empyrean greatplate",
-			"Empyrean greatplate (archaic)",
-			"Gorajan warrior top",
-			"Gorajan warrior top (Oceanic)",
-			"Gorajan warrior top (Primal)",
-			"Torva platebody"
-		]
+		"similar_items": ["Sanguine torva platebody", "Torva platebody"]
 	},
 	{
 		"main_item": "Torva platelegs",
-		"similar_items": [
-			"Empyrean greatgreaves",
-			"Empyrean greatgreaves (archaic)",
-			"Gorajan warrior legs",
-			"Gorajan warrior legs (Oceanic)",
-			"Gorajan warrior legs (Primal)",
-			"Torva platelegs"
-		]
+		"similar_items": ["Sanguine torva platelegs", "Torva platelegs"]
 	},
 	{
 		"main_item": "Trident of the seas",
