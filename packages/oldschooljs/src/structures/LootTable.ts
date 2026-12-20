@@ -15,6 +15,14 @@ export function itemTupleToTable(items: [string, number | [number, number]][]): 
 }
 
 export interface LootTableOptions {
+	/**
+	 * Weight tells how likely an item is picked comparing other items in the DropTable.
+	 * 
+	 * **limit** tells maximum total weight items can have that are added by using `.add()`.
+	 *
+	 * - Throws an error if items having `.add()` weights exceeds this value.
+	 * - Does NOT affect `.every()`, `.tertiary()`, or `.oneIn()` rolls.
+	 */
 	limit?: number;
 }
 
@@ -58,6 +66,10 @@ export default class LootTable {
 	public length: number;
 	public table: LootTableItem[];
 	public totalWeight: number;
+	/**
+	 * Maximum total weight items added by `.add()` can have.
+	 * Going over the limit throws an Error.
+	 */
 	public limit?: number;
 	public oneInItems: OneInItems[];
 	public tertiaryItems: OneInItems[];
