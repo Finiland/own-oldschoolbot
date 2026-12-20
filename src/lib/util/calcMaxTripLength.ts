@@ -6,6 +6,7 @@ import { BitField, PerkTier } from '@/lib/constants.js';
 export function patronMaxTripBonus(perkTier: PerkTier) {
 	if (perkTier === PerkTier.Two) return Time.Minute * 3;
 	else if (perkTier === PerkTier.Three) return Time.Minute * 6;
+	// CHECK THIS Here you can change how long is the max length
 	else if (perkTier >= PerkTier.Four) return Time.Minute * 10;
 	return 0;
 }
