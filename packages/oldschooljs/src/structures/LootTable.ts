@@ -17,7 +17,7 @@ export function itemTupleToTable(items: [string, number | [number, number]][]): 
 export interface LootTableOptions {
 	/**
 	 * Weight tells how likely an item is picked comparing other items in the DropTable.
-	 * 
+	 *
 	 * **limit** tells maximum total weight items can have that are added by using `.add()`.
 	 *
 	 * - Throws an error if items having `.add()` weights exceeds this value.
