@@ -123,7 +123,13 @@ class SActivityManager {
 	async processPendingActivities(): Promise<void> {
 		const activities: Activity[] = globalConfig.isProduction
 			? await prisma.$queryRaw`SELECT * FROM activity WHERE completed = false AND finish_date < NOW() LIMIT 5;`
-			: await prisma.$queryRaw`SELECT * FROM activity WHERE completed = false;`;
+			: await prisma.$queryRaw`SELECT * FROM activity WHERE completed = false AND finish_date < (NOW() AT TIME ZONE 'UTC');`;
+			
+			// CHECK THIS
+			// "Normal speed"
+			//await prisma.$queryRaw`SELECT * FROM activity WHERE completed = false AND finish_date < (NOW() AT TIME ZONE 'UTC');`;
+			// Instant (development)
+			//await prisma.$queryRaw`SELECT * FROM activity WHERE completed = false;`;
 
 		if (activities.length > 0) {
 			await prisma.activity.updateMany({
