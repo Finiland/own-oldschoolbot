@@ -215,6 +215,7 @@ import { Rockslug } from './n-s/Rockslug.js';
 import { Rogue } from './n-s/Rogue.js';
 import { Rooster } from './n-s/Rooster.js';
 import { RuneDragon } from './n-s/RuneDragon.js';
+import { SandCrab } from './n-s/SandCrab.js';
 import { ScarabMage } from './n-s/ScarabMage.js';
 import { Scorpion } from './n-s/Scorpion.js';
 import { Seagull } from './n-s/Seagull.js';
@@ -562,5 +563,6 @@ export const allLowMonsters: Record<string, SimpleMonster> = {
 	FrostNagua,
 	SulphurNagua,
 	WarpedTerrorbird,
-	WarpedTortoise
+	WarpedTortoise,
+	SandCrab
 };

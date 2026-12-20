@@ -8838,6 +8838,14 @@
 		"attack_styles_used": ["attack_magic", "attack_ranged"]
 	},
 	{
+		"id": 5935,
+		"name": "Sand Crab",
+		"time_to_finish": 20000,
+		"wildy": false,
+		"difficulty_rating": 0,
+		"qp_required": 0
+	},
+	{
 		"id": 8713,
 		"name": "Sarachnis",
 		"time_to_finish": 97800,
