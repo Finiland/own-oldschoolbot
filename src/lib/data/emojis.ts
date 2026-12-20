@@ -5,7 +5,7 @@ export const skillEmoji = {
 	firemaking: '<:firemaking:630911040175210518>',
 	thieving: '<:thieving:630910829352452123>',
 	mining: '<:mining:630911040128811010>',
-	ranged: '<:ranged:630911040258834473>',
+	ranged: '<:ranged:1583052271581663273>',
 	construction: '<:construction:630911040493715476>',
 	smithing: '<:smithing:630911040452034590>',
 	herblore: '<:herblore:630911040535658496>',
