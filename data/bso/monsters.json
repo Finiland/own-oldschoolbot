@@ -1,6 +1,6 @@
 {
-	"hash": "fd5001c95565d61c92e3446ef2f2cba9",
-	"date": "2026-12-16T18:49:51.161Z",
+	"hash": "820e3c2d58688ae47fdc8cf6d9ee3763",
+	"date": "2026-12-20T10:42:15.854Z",
 	"data": [
 		{
 			"id": 2,
@@ -5282,6 +5282,22 @@
 			"is_wildy_multi": false,
 			"items_required": ["Anti-dragon shield"],
 			"qp_required": 205,
+			"item_in_bank_boosts": [],
+			"can_barrage": false,
+			"can_chin": false,
+			"can_cannon": false,
+			"cannon_multi": false
+		},
+		{
+			"id": 5935,
+			"name": "Sand Crab",
+			"base_kill_time_ms": 20000,
+			"is_wildy": false,
+			"is_slayer_only": false,
+			"can_be_pked": false,
+			"is_wildy_multi": false,
+			"items_required": [],
+			"qp_required": 0,
 			"item_in_bank_boosts": [],
 			"can_barrage": false,
 			"can_chin": false,
