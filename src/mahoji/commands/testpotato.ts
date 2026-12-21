@@ -1031,6 +1031,14 @@ export const testPotatoCommand = globalConfig.isProduction
 							name: 'all_ca_tasks',
 							description: 'Finish all CA tasks.',
 							required: false
+						},
+						{
+							type: 'Integer',
+							name: 'slayer_points',
+							description: 'Set your slayer points.',
+							required: false,
+							min_value: 0,
+							max_value: 1_000_000
 						}
 					]
 				},
@@ -1216,7 +1224,7 @@ export const testPotatoCommand = globalConfig.isProduction
 				}
 
 				if (options.set) {
-					const { qp } = options.set;
+					const { qp, slayer_points } = options.set;
 					if (qp) {
 						await user.update({
 							QP: qp
@@ -1231,7 +1239,14 @@ export const testPotatoCommand = globalConfig.isProduction
 						});
 						return 'Finished all CA tasks.';
 					}
+					if (slayer_points) {
+						await user.update({
+							slayer_points
+						});
+						return `Set your Slayer points to ${slayer_points}`;
+					}
 				}
+
 				if (options.irontoggle) {
 					const current = user.isIronman;
 					await user.update({
