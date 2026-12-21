@@ -1100,6 +1100,11 @@ export const testPotatoCommand = globalConfig.isProduction
 							max_value: 1000
 						}
 					]
+				},
+				{
+					type: 'Subcommand',
+					name: 'skipcurrentslayertask',
+					description: 'Skip current slayer task'
 				}
 			],
 			run: async ({ options, user, interaction, rng }) => {
@@ -1601,6 +1606,26 @@ export const testPotatoCommand = globalConfig.isProduction
 					});
 
 					return `You set your slayer task to ${selectedMonster.name} using ${selectedMaster.name}.`;
+				}
+
+				if (options.skipcurrentslayertask) {
+					const usersTask = await user.fetchSlayerInfo();
+					// check user has a slayer task
+					if (usersTask.currentTask === null) {
+						return `You don't have a slayer task!`;
+					}
+
+					await prisma.slayerTask.update({
+						where: {
+							id: usersTask.currentTask?.id,
+							AND: [{ user_id: user.id }]
+						},
+						data: {
+							quantity_remaining: 0
+						}
+					});
+
+					return `Your slayer task has been skipped!`;
 				}
 
 				return 'Nothin!';
