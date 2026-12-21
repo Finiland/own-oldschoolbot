@@ -461,5 +461,5 @@ export const mazchnaMonsters: KillableMonster[] = [
 		levelRequirements: {
 			slayer: 35
 		}
-	},
+	}
 ];
