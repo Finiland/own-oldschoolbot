@@ -328,6 +328,15 @@ export const chaeldarTasks: AssignableSlayerTask[] = [
 		unlocked: true
 	},
 	{
+		monster: Monsters.SandCrab,
+		amount: [70, 130],
+		weight: 8,
+		monsters: [Monsters.SandCrab.id, Monsters.Crab.id],
+		combatLevel: 15,
+		slayerLevel: 1,
+		unlocked: true
+	},
+	{
 		monster: Monsters.ShadowWarrior,
 		amount: [70, 130],
 		weight: 8,

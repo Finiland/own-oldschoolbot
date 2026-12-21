@@ -379,6 +379,17 @@ export const mazchnaMonsters: KillableMonster[] = [
 		qpRequired: 0
 	},
 	{
+		id: Monsters.SandCrab.id,
+		name: Monsters.SandCrab.name,
+		aliases: Monsters.SandCrab.aliases,
+		timeToFinish: Time.Second * 20,
+		table: Monsters.SandCrab,
+		wildy: false,
+
+		difficultyRating: 0,
+		qpRequired: 0
+	},
+	{
 		id: Monsters.VampyreJuvinate.id,
 		name: Monsters.VampyreJuvinate.name,
 		aliases: Monsters.VampyreJuvinate.aliases,
