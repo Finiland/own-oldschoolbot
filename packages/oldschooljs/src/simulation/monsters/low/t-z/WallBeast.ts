@@ -1,8 +1,8 @@
-// droptable updated: 22.12.2026
+// Drop table updated: 22.12.2026
 import LootTable from '@/structures/LootTable.js';
 import { SimpleMonster } from '@/structures/Monster.js';
 
-export const WallBeastTable: LootTable = new LootTable({ limit: 512 })
+export const WallBeastTable: LootTable = new LootTable({ limit: 128 })
 	/* Runes */
 	.add('Air rune', 3, 3)
 	.add('Cosmic rune', 2, 3)
