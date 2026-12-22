@@ -131,7 +131,7 @@ class SActivityManager {
 			instant: () => prisma.$queryRaw<Activity[]>`SELECT * FROM activity WHERE completed = false;`
 		};
 
-		const activities: Activity[] = globalConfig.isProduction ? await speeds.normal() : await speeds.normal();
+		const activities: Activity[] = globalConfig.isProduction ? await speeds.normal() : await speeds.instant();
 
 		if (activities.length > 0) {
 			await prisma.activity.updateMany({

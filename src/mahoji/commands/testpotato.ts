@@ -1629,7 +1629,7 @@ export const testPotatoCommand = globalConfig.isProduction
 					if (!usersTask.currentTask) {
 						return `You don't have a slayer task!`;
 					}
-					
+
 					await prisma.slayerTask.update({
 						where: {
 							id: usersTask.currentTask.id,
