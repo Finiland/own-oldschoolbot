@@ -1,6 +1,6 @@
 import { GearStat } from '@oldschoolgg/gear';
 import { Time } from '@oldschoolgg/toolkit';
-import { Bank, itemID, Monsters } from 'oldschooljs';
+import { Bank, itemID, Monsters, resolveItems } from 'oldschooljs';
 
 import type { KillableMonster } from '@/lib/minions/types.js';
 
@@ -467,6 +467,7 @@ export const mazchnaMonsters: KillableMonster[] = [
 		table: Monsters.WallBeast,
 		wildy: false,
 
+		itemsRequired: resolveItems(['Spiny helmet']),
 		difficultyRating: 3,
 		qpRequired: 0,
 		levelRequirements: {
