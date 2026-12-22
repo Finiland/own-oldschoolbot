@@ -6,6 +6,17 @@ import type { KillableMonster } from '@/lib/minions/types.js';
 
 export const mazchnaMonsters: KillableMonster[] = [
 	{
+		id: Monsters.AmmoniteCrab.id,
+		name: Monsters.AmmoniteCrab.name,
+		aliases: Monsters.AmmoniteCrab.aliases,
+		timeToFinish: Time.Second * 35,
+		table: Monsters.AmmoniteCrab,
+		wildy: false,
+
+		difficultyRating: 1,
+		qpRequired: 0
+	},
+	{
 		id: Monsters.AsynShade.id,
 		name: Monsters.AsynShade.name,
 		aliases: Monsters.AsynShade.aliases,
