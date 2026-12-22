@@ -1,6 +1,6 @@
 {
-	"hash": "64c16d8748dacb451a786d53bb809706",
-	"date": "2026-12-22T11:52:06.989Z",
+	"hash": "36075f922ebf7d100198315b518d9b15",
+	"date": "2026-12-22T16:25:57.872Z",
 	"data": [
 		{
 			"id": 2,
@@ -6713,7 +6713,7 @@
 			"is_slayer_only": false,
 			"can_be_pked": false,
 			"is_wildy_multi": false,
-			"items_required": [],
+			"items_required": ["Spiny helmet"],
 			"qp_required": 0,
 			"item_in_bank_boosts": [],
 			"can_barrage": false,

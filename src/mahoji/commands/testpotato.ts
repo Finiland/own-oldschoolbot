@@ -1626,14 +1626,14 @@ export const testPotatoCommand = globalConfig.isProduction
 				if (options.skipcurrentslayertask) {
 					const usersTask = await user.fetchSlayerInfo();
 					// check user has a slayer task
-					if (usersTask.currentTask === null) {
+					if (!usersTask.currentTask) {
 						return `You don't have a slayer task!`;
 					}
 
 					await prisma.slayerTask.update({
 						where: {
-							id: usersTask.currentTask?.id,
-							AND: [{ user_id: user.id }]
+							id: usersTask.currentTask.id,
+							user_id: user.id
 						},
 						data: {
 							quantity_remaining: 0
