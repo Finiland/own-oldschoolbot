@@ -1,3 +1,7 @@
+# This is my own version of the Oldschoolbot!
+
+# All credits belong to: https://github.com/oldschoolgg/oldschoolbot
+
 [![Discord](https://i.imgur.com/AWqUL0x.png)](http://discord.gg/ob) [![Discord](https://i.imgur.com/OcOyprP.png)](https://invite.oldschool.gg/)
 
 # ![Logo](https://i.imgur.com/VLvOEwo.png) Old School Bot
