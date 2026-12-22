@@ -363,10 +363,10 @@ export const vannakaTasks: AssignableSlayerTask[] = [
 		unlocked: true
 	},
 	{
-		monster: Monsters.SandCrab,
+		monster: Monsters.Crab,
 		amount: [40, 90],
 		weight: 1,
-		monsters: [Monsters.SandCrab.id, Monsters.Crab.id],
+		monsters: [Monsters.Crab.id, Monsters.SandCrab.id, Monsters.AmmoniteCrab.id],
 		combatLevel: 15,
 		slayerLevel: 1,
 		unlocked: true

@@ -213,6 +213,14 @@
 		"attack_styles_used": ["attack_magic", "attack_ranged"]
 	},
 	{
+		"id": 7799,
+		"name": "Ammonite Crab",
+		"time_to_finish": 35000,
+		"wildy": false,
+		"difficulty_rating": 1,
+		"qp_required": 0
+	},
+	{
 		"id": 13685,
 		"name": "Amoxliatl",
 		"time_to_finish": 180000,

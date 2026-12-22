@@ -82,10 +82,10 @@ export const mazchnaTasks: AssignableSlayerTask[] = [
 		unlocked: true
 	},
 	{
-		monster: Monsters.SandCrab,
+		monster: Monsters.Crab,
 		amount: [30, 50],
 		weight: 8,
-		monsters: [Monsters.SandCrab.id, Monsters.Crab.id],
+		monsters: [Monsters.Crab.id, Monsters.SandCrab.id, Monsters.AmmoniteCrab.id],
 		combatLevel: 15,
 		slayerLevel: 1,
 		unlocked: true

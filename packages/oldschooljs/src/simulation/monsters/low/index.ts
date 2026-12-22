@@ -1,3 +1,4 @@
+import { AmmoniteCrab } from '@/simulation/monsters/low/a-f/AmmoniteCrab.js';
 import { FrostNagua } from '@/simulation/monsters/low/a-f/FrostNagua.js';
 import type { SimpleMonster } from '@/structures/Monster.js';
 import { DagannothPrime } from '../bosses/DagannothPrime.js';
@@ -564,5 +565,6 @@ export const allLowMonsters: Record<string, SimpleMonster> = {
 	SulphurNagua,
 	WarpedTerrorbird,
 	WarpedTortoise,
-	SandCrab
+	SandCrab,
+	AmmoniteCrab
 };
