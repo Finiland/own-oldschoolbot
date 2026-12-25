@@ -40,7 +40,10 @@ const slayerHelmSimilar = resolveItems([
 	'Tztok slayer helmet',
 	'Vampyric slayer helmet',
 	'Tzkal slayer helmet',
-	'Araxyte slayer helmet'
+	'Araxyte slayer helmet',
+	'Hooded slayer helmet',
+	'Oathplate slayer helmet',
+	'Radiant slayer helmet'
 ]);
 const slayerHelmSimilarI = resolveItems([
 	'Black slayer helmet (i)',
@@ -55,8 +58,12 @@ const slayerHelmSimilarI = resolveItems([
 	'Tztok slayer helmet (i)',
 	'Vampyric slayer helmet (i)',
 	'Tzkal slayer helmet (i)',
-	'Araxyte slayer helmet (i)'
+	'Araxyte slayer helmet (i)',
+	'Hooded slayer helmet (i)',
+	'Oathplate slayer helmet (i)',
+	'Radiant slayer helmet (i)'
 ]);
+const slayerHelmSimilarAll = [...slayerHelmSimilar, ...slayerHelmSimilarI];
 const bowfaCorruptSimilar = resolveItems([
 	25_869, // Red, 'duplicate' according to osrsbox item-search
 	25_884, // White
@@ -292,11 +299,11 @@ const source: [string, (string | number)[]][] = [
 			]
 		]
 	],
-	['Nose peg', slayerHelmSimilar],
-	['Earmuffs', slayerHelmSimilar],
-	['Spiny helmet', slayerHelmSimilar],
-	['Facemask', slayerHelmSimilar],
-	['Reinforced goggles', slayerHelmSimilar],
+	['Nose peg', [...slayerHelmSimilarAll]],
+	['Earmuffs', [...slayerHelmSimilarAll]],
+	['Spiny helmet', [...slayerHelmSimilarAll]],
+	['Facemask', [...slayerHelmSimilarAll]],
+	['Reinforced goggles', [...slayerHelmSimilarAll]],
 	['Anti-dragon shield', [11_284, 11_283, 21_633, 21_634, 22_003, 22_002]],
 	[
 		'Staff of water',
@@ -518,18 +525,14 @@ for (const cape of skillcapes) {
 }
 
 for (const { baseItem, dyedVersions } of dyedItems) {
-	// Update matching child rows (simmilarItems) first:
-	const matchingChildren = source.filter(s => s[1].includes(baseItem.name));
-
-	if (matchingChildren.length > 0) {
-		for (const matchingRow of matchingChildren) {
-			// Check children (simmilarItems) for dyed variants and add those:
-			for (const subSimilarItem of matchingRow[1]) {
-				const dyedVariant = dyedItems.find(i => i.baseItem.name === subSimilarItem);
-				if (dyedVariant) {
-					matchingRow[1].push(...dyedVariant.dyedVersions.map(i => i.item.id));
-				}
-			}
+	const dyedVersionIDs = dyedVersions.map(i => i.item.id);
+	// Update matching child rows (similarItems) first without mutating shared arrays:
+	for (const row of source) {
+		const containsBase = row[1].includes(baseItem.name) || row[1].includes(baseItem.id);
+		if (!containsBase) continue;
+		const missingDyedIDs = dyedVersionIDs.filter(id => !row[1].includes(id));
+		if (missingDyedIDs.length > 0) {
+			row[1] = [...row[1], ...missingDyedIDs];
 		}
 	}
 
@@ -537,10 +540,13 @@ for (const { baseItem, dyedVersions } of dyedItems) {
 	const existingRoot = source.find(s => s[0] === baseItem.name);
 	if (existingRoot) {
 		// Update existing root entry:
-		existingRoot[1].push(...dyedVersions.map(i => i.item.id));
+		const missingDyedIDs = dyedVersionIDs.filter(id => !existingRoot[1].includes(id));
+		if (missingDyedIDs.length > 0) {
+			existingRoot[1] = [...existingRoot[1], ...missingDyedIDs];
+		}
 	} else {
 		// ...Or create a new entry:
-		source.push([baseItem.name, dyedVersions.map(i => i.item.id)]);
+		source.push([baseItem.name, dyedVersionIDs]);
 	}
 }
 
