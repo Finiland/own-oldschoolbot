@@ -4,6 +4,7 @@ trivia-questions.json
 dist/
 icon_cache/
 .env
+.env.backup
 /logs
 
 .yarn
