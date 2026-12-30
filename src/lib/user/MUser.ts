@@ -91,6 +91,7 @@ import { getParsedStashUnits } from '@/mahoji/lib/abstracted_commands/stashUnits
 const autocompleteUserFields = new Set([
 	'bank',
 	'GP',
+	'QP',
 	'bitfield',
 	'collectionLogBank',
 	'combat_options',
