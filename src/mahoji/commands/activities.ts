@@ -306,19 +306,39 @@ export const activitiesCommand = defineCommand({
 					autocomplete: cachedAutocomplete({
 						async load({ getUser }) {
 							const user = await getUser();
-							return quests.map(quest => ({
-								name: quest.name,
-								completed: user.user.finished_quest_ids.includes(quest.id)
-							}));
+							const finishedQuestIds = new Set(user.user.finished_quest_ids);
+							return quests.map(quest => {
+								const completed = finishedQuestIds.has(quest.id);
+								const hasQpReq = !quest.qpReq || user.QP >= quest.qpReq;
+								const hasPreReqs =
+									!quest.prerequisitesQuests ||
+									quest.prerequisitesQuests.every(questReq => finishedQuestIds.has(questReq));
+								const hasSkills = !quest.skillReqs || user.hasSkillReqs(quest.skillReqs);
+								const hasIronmanSkills =
+									!user.isIronman ||
+									!quest.ironmanSkillReqs ||
+									user.hasSkillReqs(quest.ironmanSkillReqs);
+
+								return {
+									name: quest.name,
+									completed,
+									doable: !completed && hasQpReq && hasPreReqs && hasSkills && hasIronmanSkills
+								};
+							});
 						},
 						match(candidates, { value }) {
 							const search = value.toLowerCase();
 							const matching = candidates.filter(
 								quest => !search || quest.name.toLowerCase().includes(search)
 							);
-							const unfinished = matching.filter(quest => !quest.completed);
+							const unfinished = matching
+								.filter(quest => !quest.completed)
+								.sort((a, b) => Number(b.doable) - Number(a.doable));
 							return unfinished.length
-								? unfinished.map(quest => ({ name: quest.name, value: quest.name }))
+								? unfinished.map(quest => ({
+										name: quest.doable ? `${quest.name} (doable ✓)` : quest.name,
+										value: quest.name
+									}))
 								: matching.map(quest => ({ name: `${quest.name} (completed)`, value: quest.name }));
 						}
 					}),
