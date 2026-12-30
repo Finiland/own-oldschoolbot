@@ -1113,6 +1113,11 @@ export const testPotatoCommand = globalConfig.isProduction
 					type: 'Subcommand',
 					name: 'skipcurrentslayertask',
 					description: 'Skip current slayer task'
+				},
+				{
+					type: 'Subcommand',
+					name: 'finishtrip',
+					description: 'Finishes current SOLO trip immediately'
 				}
 			],
 			run: async ({ options, user, interaction, rng }) => {
@@ -1641,6 +1646,38 @@ export const testPotatoCommand = globalConfig.isProduction
 					});
 
 					return `Your slayer task has been skipped!`;
+				}
+
+				// finishes user's trip immediately if they're doing it SOLO!
+				if (options.finishtrip) {
+					const mName = user.minionName;
+					const currentTask = await ActivityManager.getActivityOfUser(user.id);
+
+					if (!currentTask) {
+						return `${mName} isn't doing anything at the moment, so there's nothing to finish.`;
+					}
+
+					if ('users' in currentTask && currentTask.users.length > 1) {
+						return 'Your minion is on a group activity so your trip cannot be finished!';
+					}
+
+					const updated = await prisma.activity.updateMany({
+						where: {
+							id: currentTask.id,
+							user_id: BigInt(user.id),
+							completed: false,
+							group_activity: false
+						},
+						data: {
+							finish_date: new Date(0)
+						}
+					});
+
+					if (updated.count === 0) {
+						return `Could not finish ${mName}'s trip (it may have already finished or be a group activity).`;
+					}
+
+					return `${mName}'s trip will finish in a moment!`;
 				}
 
 				return 'Nothin!';
