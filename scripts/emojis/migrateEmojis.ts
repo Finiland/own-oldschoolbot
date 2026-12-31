@@ -1,6 +1,5 @@
 // CAUTION: THIS IS DONE BY AI!
 
-
 /**
  * Migrates custom Discord emojis found in `src/` and `packages/` into this bot's
  * Application Emojis (max 2,000, usable everywhere without extra emoji servers or
