@@ -1,4 +1,4 @@
-import { Events } from '@oldschoolgg/toolkit';
+import { Emoji, Events } from '@oldschoolgg/toolkit';
 import { Bank, EMonster, itemID } from 'oldschooljs';
 import { afterEach, describe, expect, test, vi } from 'vitest';
 
@@ -28,7 +28,7 @@ describe('announceLoot', () => {
 
 		expect(emit).toHaveBeenCalledWith(
 			Events.ServerNotification,
-			"**Magnaboy's** minion, <:minion:778418736180494347> Your minion, just received **1x Egg**, their Man KC is 12!"
+			`**Magnaboy's** minion, ${Emoji.Minion} Your minion, just received **1x Egg**, their Man KC is 12!`
 		);
 	});
 
@@ -53,7 +53,7 @@ describe('announceLoot', () => {
 		expect(getKCSpy).not.toHaveBeenCalled();
 		expect(emit).toHaveBeenCalledWith(
 			Events.ServerNotification,
-			"**Magnaboy's** minion, <:minion:778418736180494347> Your minion, just received **1x Avernic treads**, their Doom of Mokhaiotl Total Delves is 17!"
+			`**Magnaboy's** minion, ${Emoji.Minion} Your minion, just received **1x Avernic treads**, their Doom of Mokhaiotl Total Delves is 17!`
 		);
 	});
 });
