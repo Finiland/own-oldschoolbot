@@ -12,7 +12,7 @@ export const gwdKillables: KillableMonster[] = [
 		aliases: Monsters.GeneralGraardor.aliases,
 		timeToFinish: Time.Minute * 5.1,
 		table: Monsters.GeneralGraardor,
-		emoji: '<:Pet_general_graardor:324127377376673792>',
+		emoji: '<:Pet_general_graardor:1588163885494698267>',
 		wildy: false,
 
 		difficultyRating: 7,
@@ -54,7 +54,7 @@ export const gwdKillables: KillableMonster[] = [
 		aliases: Monsters.CommanderZilyana.aliases,
 		timeToFinish: Time.Minute * 5.1,
 		table: Monsters.CommanderZilyana,
-		emoji: '<:Pet_zilyana:324127378248957952>',
+		emoji: '<:Pet_zilyana:1588163909217685575>',
 		wildy: false,
 
 		difficultyRating: 7,
@@ -114,7 +114,7 @@ export const gwdKillables: KillableMonster[] = [
 		aliases: Monsters.Kreearra.aliases,
 		timeToFinish: Time.Minute * 5.1,
 		table: Monsters.Kreearra,
-		emoji: '<:Pet_kreearra:324127377305239555>',
+		emoji: '<:Pet_kreearra:1588163892163649557>',
 		wildy: false,
 
 		difficultyRating: 7,
@@ -166,7 +166,7 @@ export const gwdKillables: KillableMonster[] = [
 		aliases: Monsters.KrilTsutsaroth.aliases,
 		timeToFinish: Time.Minute * 5.1,
 		table: Monsters.KrilTsutsaroth,
-		emoji: '<:Pet_kril_tsutsaroth:324127377527406594>',
+		emoji: '<:Pet_kril_tsutsaroth:1588163895254716457>',
 		wildy: false,
 
 		difficultyRating: 7,

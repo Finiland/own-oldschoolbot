@@ -345,7 +345,7 @@ export const sellCommand = defineCommand({
 			totalPrice
 		)})** (${taxRatePercent}% below market price). ${
 			hasSkipper
-				? '\n\n<:skipper:755853421801766912> Skipper has negotiated with the bank and you were charged less tax on the sale!'
+				? '\n\n<:skipper:1588163696532783155> Skipper has negotiated with the bank and you were charged less tax on the sale!'
 				: ''
 		}`;
 	}

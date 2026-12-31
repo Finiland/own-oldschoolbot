@@ -366,7 +366,7 @@ const tripFinishEffects: TripFinishEffect[] = [
 				const otherLoot = new Bank().add(MysteryBoxes.roll());
 				const bonusLoot = new Bank().add(loot).add(otherLoot);
 
-				messages.push(`<:mysterybox:680783258488799277> **You received 2x loot and ${otherLoot}.**`);
+				messages.push(`<:MysteryBox:1588163827747258378> **You received 2x loot and ${otherLoot}.**`);
 
 				await Promise.all([
 					await user.statsBankUpdate('doubled_loot_bank', bonusLoot),
@@ -396,7 +396,7 @@ const tripFinishEffects: TripFinishEffect[] = [
 					}
 					await user.statsBankUpdate('peky_loot_bank', bonusLoot);
 					messages.push(
-						`<:peky:787028037031559168> Peky flew off and got you some seeds during this trip: ${bonusLoot}.`
+						`<:peky:1588163726723252334> Peky flew off and got you some seeds during this trip: ${bonusLoot}.`
 					);
 					break;
 				}
@@ -407,7 +407,7 @@ const tripFinishEffects: TripFinishEffect[] = [
 					}
 					await user.statsBankUpdate('obis_loot_bank', bonusLoot);
 					messages.push(
-						`<:obis:787028036792614974> Obis did some runecrafting during this trip and got you: ${bonusLoot}.`
+						`<:obis:1588163723288117381> Obis did some runecrafting during this trip and got you: ${bonusLoot}.`
 					);
 					break;
 				}
@@ -418,7 +418,7 @@ const tripFinishEffects: TripFinishEffect[] = [
 					}
 					await user.statsBankUpdate('brock_loot_bank', bonusLoot);
 					messages.push(
-						`<:brock:787310793183854594> Brock did some woodcutting during this trip and got you: ${bonusLoot}.`
+						`<:brock:1588163748265468064> Brock did some woodcutting during this trip and got you: ${bonusLoot}.`
 					);
 					break;
 				}
@@ -429,7 +429,7 @@ const tripFinishEffects: TripFinishEffect[] = [
 					}
 					await user.statsBankUpdate('wilvus_loot_bank', bonusLoot);
 					messages.push(
-						`<:wilvus:787320791011164201> Wilvus did some pickpocketing during this trip and got you: ${bonusLoot}.`
+						`<:wilvus:1588164068978462855> Wilvus did some pickpocketing during this trip and got you: ${bonusLoot}.`
 					);
 					break;
 				}
@@ -442,7 +442,7 @@ const tripFinishEffects: TripFinishEffect[] = [
 					await user.statsBankUpdate('smokey_loot_bank', bonusLoot);
 					if (bonusLoot.length > 0) {
 						messages.push(
-							`<:smokey:787333617037869139> Smokey did some walking around while you were on your trip and found you ${bonusLoot}.`
+							`<:smokey_2:1588164072241627140> Smokey did some walking around while you were on your trip and found you ${bonusLoot}.`
 						);
 					}
 					break;
@@ -460,7 +460,7 @@ const tripFinishEffects: TripFinishEffect[] = [
 						bonusLoot.add('Banana', randInt(1, 3));
 					}
 					await user.statsBankUpdate('harry_loot_bank', bonusLoot);
-					messages.push(`<:harry:749945071104819292>: ${bonusLoot}.`);
+					messages.push(`<:harry:1588163736676606114>: ${bonusLoot}.`);
 					break;
 				}
 				default: {
@@ -497,11 +497,11 @@ const tripFinishEffects: TripFinishEffect[] = [
 				]);
 				const hasMasterCape = user.hasEquipped('Magic master cape');
 				messages.push(
-					`<:Voidling:886284972380545034> ${alchResult.maxCasts}x ${
+					`<:Voidling:1588163732834484338> ${alchResult.maxCasts}x ${
 						alchResult.itemToAlch.name
 					} ${toKMB(alchResult.bankToAdd.amount('Coins'))} GP ${
-						!voidlingEquipped && !hasMasterCape ? '<:bank:739459924693614653>⏬' : ''
-					}${hasMasterCape ? '<:Magicmastercape:1115026341314703492>⏫' : ''}`
+						!voidlingEquipped && !hasMasterCape ? '<:Bank:1588163830909898792>⏬' : ''
+					}${hasMasterCape ? '<:Magicmastercape:1588164075718844509>⏫' : ''}`
 				);
 				return {
 					itemsToAddWithCL: alchResult.bankToAdd,
@@ -703,9 +703,9 @@ const tripFinishEffects: TripFinishEffect[] = [
 				}
 
 				if (cost.length > 0 && loot.length === 0) {
-					messages.push(`<:moonlightMutator:1220590471613513780> Mutated ${cost}, but all died`);
+					messages.push(`<:moonlightMutator:1588164079011238041> Mutated ${cost}, but all died`);
 				} else if (loot.length > 0) {
-					messages.push(`<:moonlightMutator:1220590471613513780> Mutated ${cost}; ${loot} survived`);
+					messages.push(`<:moonlightMutator:1588164079011238041> Mutated ${cost}; ${loot} survived`);
 				}
 
 				return {

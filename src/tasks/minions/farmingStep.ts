@@ -806,7 +806,7 @@ async function applyBSOPostHarvestLoot(options: {
 	if (loot.has('Plopper')) {
 		loot.set('Plopper', 1);
 		infoStr.push(
-			'<:plopper:787310793321349120> You found a pig on a farm and have adopted it to help you with farming.'
+			'<:plopper:1588163729537765417> You found a pig on a farm and have adopted it to help you with farming.'
 		);
 	}
 

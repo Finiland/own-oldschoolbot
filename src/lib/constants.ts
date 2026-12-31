@@ -602,7 +602,7 @@ export const badges: { [key: number]: string } = {
 	[BadgesEnum.Slayer]: Emoji.Slayer,
 	[BadgesEnum.TopGiveawayer]: Emoji.SantaHat,
 	[BadgesEnum.Farmer]: Emoji.Farming,
-	[BadgesEnum.Hacktoberfest]: '<:hacktoberfest:1304259875634942082>',
+	[BadgesEnum.Hacktoberfest]: '<:hacktoberfest:1588163777633976392>',
 	[BadgesEnum.CyrEarlySupporter]: Emoji.Seer,
 	[BadgesEnum.TopClueHunter]: Emoji.ClueScroll
 };

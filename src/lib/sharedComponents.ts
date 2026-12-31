@@ -3,22 +3,22 @@ import { ButtonBuilder, ButtonStyle, ComponentType } from '@oldschoolgg/discord'
 const buttonSource = [
 	{
 		label: 'Wiki',
-		emoji: '802136964027121684',
+		emoji: '1588164058194907288',
 		url: 'https://wiki.oldschool.gg/'
 	},
 	{
 		label: 'Patreon',
-		emoji: '679334888792391703',
+		emoji: '1588164061256876198',
 		url: 'https://www.patreon.com/OldSchoolCyr'
 	},
 	{
 		label: 'Support Server',
-		emoji: '778418736180494347',
+		emoji: '1588164066021740584',
 		url: 'https://www.discord.gg/ob'
 	},
 	{
 		label: 'Bot Invite',
-		emoji: '778418736180494347',
+		emoji: '1588164066021740584',
 		url: 'http://www.oldschool.gg/invite/osb'
 	}
 ];

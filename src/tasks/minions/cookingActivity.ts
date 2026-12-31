@@ -92,7 +92,7 @@ export const cookingTask: MinionTask = {
 				if (roll(dropRate)) {
 					loot.add('Remy');
 					str +=
-						"\n<:remy:748491189925183638> A small rat notices you cooking, and tells you you're cooking it all wrong! He crawls into your bank to help you with your cooking. You can equip Remy for a boost to your cooking skills.";
+						"\n<:remy:1588163706104057948> A small rat notices you cooking, and tells you you're cooking it all wrong! He crawls into your bank to help you with your cooking. You can equip Remy for a boost to your cooking skills.";
 					break;
 				}
 			}
