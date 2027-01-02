@@ -249,7 +249,7 @@ export const tameKillableMonsters: TameKillableMonster[] = [
 		name: 'Chambers of Xeric',
 		aliases: ['cox', 'chambers of xeric'],
 		timeToFinish: Time.Minute * 90,
-		emoji: '<:Dharoks_helm:403038864199122947>',
+		emoji: '<:Dharoks_helm:1588163761783578816>',
 		wildy: false,
 		difficultyRating: 4,
 		itemsRequired: resolveItems([]),
@@ -533,8 +533,8 @@ export const tameSpecies: Species[] = [
 			.add('Elder rune', 100)
 			.add('Astral rune', 600)
 			.add('Coins', 10_000_000),
-		emoji: '<:dragonEgg:858948148641660948>',
-		emojiID: '858948148641660948'
+		emoji: '<:dragonEgg:1588163764933496873>',
+		emojiID: '1588163764933496873'
 	},
 	{
 		id: TameSpeciesID.Monkey,
@@ -550,8 +550,8 @@ export const tameSpecies: Species[] = [
 		relevantLevelCategory: 'gatherer',
 		hatchTime: Time.Hour * 4.5,
 		egg: Items.getOrThrow('Monkey egg'),
-		emoji: '<:monkey_egg:883326001445224488>',
-		emojiID: '883326001445224488',
+		emoji: '<:monkey_egg:1588163768133886033>',
+		emojiID: '1588163768133886033',
 		mergingCost: new Bank()
 			.add('Banana', 3000)
 			.add('Magic banana', 50)
@@ -575,8 +575,8 @@ export const tameSpecies: Species[] = [
 		relevantLevelCategory: 'support',
 		hatchTime: Time.Hour * 4.5,
 		egg: Items.getOrThrow('Eagle egg'),
-		emoji: '<:EagleEgg:1201712371371085894>',
-		emojiID: '1201712371371085894',
+		emoji: '<:EagleEgg:1588163773733281896>',
+		emojiID: '1588163773733281896',
 		mergingCost: new Bank()
 			.add('Solite', 150)
 			.add('Soul rune', 2500)

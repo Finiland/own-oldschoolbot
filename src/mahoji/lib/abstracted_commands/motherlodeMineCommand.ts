@@ -101,7 +101,7 @@ export async function motherlodeMineCommand({
 	}.`;
 
 	if (user.usingPet('Doug')) {
-		response += '\n<:doug:748892864813203591> Doug joins you on your mining trip!';
+		response += '\n<:doug:1588163699862933736> Doug joins you on your mining trip!';
 	}
 
 	if (boosts.length > 0) {

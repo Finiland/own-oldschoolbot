@@ -220,7 +220,7 @@ export const cookCommand = defineCommand({
 			duration
 		)} to finish.${
 			hasRemy
-				? "\n<:remy:748491189925183638> Remy jumps on your minions' head to help them with their cooking!"
+				? "\n<:remy:1588163706104057948> Remy jumps on your minions' head to help them with their cooking!"
 				: ''
 		}${boosts.length > 0 ? `\n\nBoosts: ${boosts.join(', ')}` : ''}`;
 	}

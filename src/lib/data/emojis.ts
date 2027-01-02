@@ -1,61 +1,61 @@
 import { globalConfig } from '@/lib/constants.js';
 
 export const skillEmoji = {
-	runecraft: '<:runecraft:630911040435257364>',
-	firemaking: '<:firemaking:630911040175210518>',
-	thieving: '<:thieving:630910829352452123>',
-	mining: '<:mining:630911040128811010>',
-	ranged: '<:ranged:1583052271581663273>',
-	construction: '<:construction:630911040493715476>',
-	smithing: '<:smithing:630911040452034590>',
-	herblore: '<:herblore:630911040535658496>',
-	attack: '<:attack:630911039969427467>',
-	strength: '<:strength:630911040481263617>',
-	defence: '<:defence:630911040393052180>',
-	fishing: '<:fishing:630911040091193356>',
-	hitpoints: '<:hitpoints:630911040460292108>',
-	total: '<:xp:630911040510623745>',
-	overall: '<:xp:630911040510623745>',
-	magic: '<:magic:630911040334331917>',
-	crafting: '<:crafting:630911040460161047>',
-	agility: '<:agility:630911040355565568>',
-	fletching: '<:fletching:630911040544309258>',
-	cooking: '<:cooking:630911040426868756>',
-	farming: '<:farming:630911040355565599>',
-	slayer: '<:slayer:630911040560824330>',
-	prayer: '<:prayer:630911040426868746>',
-	woodcutting: '<:woodcutting:630911040099450892>',
-	hunter: '<:hunter:630911040166559784>',
-	cml: '<:CrystalMathLabs:364657225249062912>',
-	clock: '<:ehpclock:352323705210142721>',
-	combat: '<:combat:802136963956080650>',
-	dungeoneering: '<:dungeoneering:828683755198873623>',
-	invention: '<:Invention:936219232146980874>',
-	divination: '<:Divination:1187656347345494116>'
+	runecraft: '<:runecraft:1587870916157640704>',
+	firemaking: '<:firemaking:1587870913657831675>',
+	thieving: '<:thieving:1587870911212560476>',
+	mining: '<:mining:1587870909560131654>',
+	ranged: '<:ranged:1587872266006307038>',
+	construction: '<:construction:1587870907521835069>',
+	smithing: '<:smithing:1587870905286131852>',
+	herblore: '<:herblore:1587870903268802610>',
+	attack: '<:attack:1587870901213466684>',
+	strength: '<:strength:1587870898914992249>',
+	defence: '<:defence:1587870896906043412>',
+	fishing: '<:fishing:1587870894703906958>',
+	hitpoints: '<:hitpoints:1587870892367683735>',
+	total: '<:xp:1587870890149019778>',
+	overall: '<:xp:1587870890149019778>',
+	magic: '<:magic:1587870887997087805>',
+	crafting: '<:crafting:1587870885224915240>',
+	agility: '<:agility:1587870882531909702>',
+	fletching: '<:fletching:1587870878644052029>',
+	cooking: '<:cooking:1587870876781781053>',
+	farming: '<:farming:1587870874894209265>',
+	slayer: '<:slayer:1587870872603988090>',
+	prayer: '<:prayer:1587870864320368681>',
+	woodcutting: '<:woodcutting:1587870862789312642>',
+	hunter: '<:hunter:1587870860801478706>',
+	cml: '<:CrystalMathLabs:1588163781039755295>',
+	clock: '<:ehpclock:1588163784500056175>',
+	combat: '<:combat:1587870858964238416>',
+	dungeoneering: '<:dungeoneering:1587870856720154664>',
+	invention: '<:invention:1587870854551961762>',
+	divination: '<:divination:1587870852681171046>'
 };
 
 export const EmojiId = {
-	ClueScroll: '365003979840552960',
-	Farming: '630911040355565599',
-	Casket: '365003978678730772',
-	Seedpack: '977410792754413668',
-	Slayer: '630911040560824330',
-	MoneyBag: '493286312854683654',
-	BirdsNest: '692946556399124520',
-	Leagues: '660333438016028723',
-	Gear: '835314891950129202',
-	Minion: '778418736180494347',
-	MysteryBox: '680783258488799277',
-	Bank: '739459924693614653',
-	ItemContract: '988422348434718812',
-	HugeXPLamp: '988325171498721290',
-	Fishing: '630911040091193356'
+	ClueScroll: '1587870850894528615',
+	Farming: '1587870874894209265',
+	Casket: '1588163798169030829',
+	Seedpack: '1588163811075166251',
+	Slayer: '1587870872603988090',
+	MoneyBag: '1588163814036086835',
+	BirdsNest: '1588163817316159548',
+	Leagues: '1588163820961136850',
+	Gear: '1588163824182104169',
+	Minion: '1587870845995458642',
+	MysteryBox: '1588163827747258378',
+	Bank: '1588163830909898792',
+	ItemContract: '1588163686336565368',
+	HugeXPLamp: '1588163689490423919',
+	Fishing: '1587870894703906958'
 };
 
 export const ReactEmoji = globalConfig.isProduction
 	? {
-			Happy: 'RSHappy:380915244760825857',
-			Sad: 'RSSad:380915244652036097',
+			Happy: 'RSHappy:1588163804523401246',
+			Sad: 'RSSad:1588163807975579739',
 			Gift: '🎁'
 		}
 	: {
@@ -65,11 +65,11 @@ export const ReactEmoji = globalConfig.isProduction
 		};
 
 export const miscEmojis = {
-	barrowsChests: '<:Dharoks_helm:403038864199122947>',
-	hespori: '<:Bottomless_compost_bucket:545978484078411777>',
-	bryophyta: '<:Bryophytas_essence:455835859799769108>',
-	crazyArchaeologist: '<:Fedora:456179157303427092>',
-	derangedArchaeologist: '<:Fedora:456179157303427092>',
-	mimic: '<:Casket:365003978678730772>',
-	obor: '<:Hill_giant_club:421045456194240523>'
+	barrowsChests: '<:Dharoks_helm:1588163761783578816>',
+	hespori: '<:Bottomless_compost_bucket:1588163787872014536>',
+	bryophyta: '<:Bryophytas_essence:1588163791252627466>',
+	crazyArchaeologist: '<:Fedora:1588163794788683818>',
+	derangedArchaeologist: '<:Fedora:1588163794788683818>',
+	mimic: '<:Casket:1588163798169030829>',
+	obor: '<:Hill_giant_club:1588163800841068713>'
 } as const;

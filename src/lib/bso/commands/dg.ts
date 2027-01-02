@@ -211,7 +211,7 @@ function formatMissingStats(missingStats: SkillRequirements) {
 
 function statsCommand(user: MUser) {
 	const maxFloor = calcMaxFloorUserCanDo(user);
-	let str = `<:dungeoneeringToken:829004684685606912> **Dungeoneering Tokens:** ${user.user.dungeoneering_tokens.toLocaleString()}
+	let str = `<:dungeoneeringToken:1588163739943829516> **Dungeoneering Tokens:** ${user.user.dungeoneering_tokens.toLocaleString()}
 **Max floor:** ${maxFloor}`;
 	const { boosts } = calcUserGorajanShardChance(user);
 	if (boosts.length > 0) {

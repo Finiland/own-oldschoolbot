@@ -143,7 +143,7 @@ export const wintertodtTask: MinionTask = {
 		}
 
 		if (gotToad) {
-			output += '\n\n<:wintertoad:749945071230779493> A Wintertoad sneakily hops into your bank!';
+			output += '\n\n<:wintertoad:1588163712831717528> A Wintertoad sneakily hops into your bank!';
 		}
 		if (flappyRes.shouldGiveBoost) output += `\n${flappyRes.userMsg}`;
 		const files = [image];

@@ -72,7 +72,7 @@ export const degradeableItems: DegradeableItem[] = [
 			cost: new Bank().add('Abyssal whip').freeze(),
 			charges: 10_000
 		},
-		emoji: '<:Abyssal_tentacle:1068551359755989033>'
+		emoji: '<:Abyssal_tentacle:1588163999969583164>'
 	},
 	{
 		item: Items.getOrThrow('Sanguinesti staff'),
@@ -105,7 +105,7 @@ export const degradeableItems: DegradeableItem[] = [
 		},
 		convertOnCharge: true,
 		unchargedItem: Items.getOrThrow('Void staff (u)'),
-		emoji: '<:Sanguinesti_staff_uncharged:455403545298993162>',
+		emoji: '<:Sanguinesti_staff_uncharged:1588164003241402368>',
 		refundVariants: []
 	},
 	{
@@ -121,7 +121,7 @@ export const degradeableItems: DegradeableItem[] = [
 		},
 		unchargedItem: Items.getOrThrow('Celestial ring (uncharged)'),
 		convertOnCharge: true,
-		emoji: '<:Celestial_ring:1068551362587132084>'
+		emoji: '<:Celestial_ring:1588164006345056398>'
 	},
 	{
 		item: Items.getOrThrow('Ash sanctifier'),
@@ -135,7 +135,7 @@ export const degradeableItems: DegradeableItem[] = [
 			charges: 10
 		},
 		unchargedItem: Items.getOrThrow('Ash sanctifier'),
-		emoji: '<:Ash_sanctifier:1068551364168405032>'
+		emoji: '<:Ash_sanctifier:1588164009423675494>'
 	},
 	{
 		item: Items.getOrThrow('Serpentine helm'),
@@ -150,7 +150,7 @@ export const degradeableItems: DegradeableItem[] = [
 		},
 		unchargedItem: Items.getOrThrow('Serpentine helm (uncharged)'),
 		convertOnCharge: true,
-		emoji: '<:Serpentine_helm:1068491236123619379>'
+		emoji: '<:Serpentine_helm:1588164013349667059>'
 	},
 	{
 		item: Items.getOrThrow('Amulet of blood fury'),
@@ -165,7 +165,7 @@ export const degradeableItems: DegradeableItem[] = [
 		},
 		unchargedItem: Items.getOrThrow('Amulet of fury'),
 		convertOnCharge: true,
-		emoji: '<:Amulet_of_blood_fury:1068491286530752562>'
+		emoji: '<:Amulet_of_blood_fury:1588164017195712662>'
 	},
 	{
 		item: Items.getOrThrow("Tumeken's shadow"),
@@ -180,7 +180,7 @@ export const degradeableItems: DegradeableItem[] = [
 		},
 		unchargedItem: Items.getOrThrow("Tumeken's shadow (uncharged)"),
 		convertOnCharge: true,
-		emoji: '<:Tumekens_shadow:1068491239302901831>'
+		emoji: '<:Tumekens_shadow:1588164022069629018>'
 	},
 	{
 		item: Items.getOrThrow('Eye of ayak'),

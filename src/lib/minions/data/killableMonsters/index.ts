@@ -42,7 +42,7 @@ const killableMonsters: KillableMonster[] = [
 		aliases: Monsters.Barrows.aliases,
 		timeToFinish: Time.Minute * 4.15,
 		table: Monsters.Barrows,
-		emoji: '<:Dharoks_helm:403038864199122947>',
+		emoji: '<:Dharoks_helm:1588163761783578816>',
 		wildy: false,
 		difficultyRating: 4,
 		itemsRequired: resolveItems([]),
@@ -317,7 +317,7 @@ const killableMonsters: KillableMonster[] = [
 		aliases: Monsters.DagannothPrime.aliases,
 		timeToFinish: Time.Minute * 1.9,
 		table: Monsters.DagannothPrime,
-		emoji: '<:Pet_dagannoth_prime:324127376877289474>',
+		emoji: '<:Pet_dagannoth_prime:1588163871779324008>',
 		wildy: false,
 
 		difficultyRating: 5,
@@ -358,7 +358,7 @@ const killableMonsters: KillableMonster[] = [
 		aliases: Monsters.DagannothRex.aliases,
 		timeToFinish: Time.Minute * 1.9,
 		table: Monsters.DagannothRex,
-		emoji: '<:Pet_dagannoth_rex:324127377091330049>',
+		emoji: '<:Pet_dagannoth_rex:1588163875453280276>',
 		wildy: false,
 
 		difficultyRating: 5,
@@ -395,7 +395,7 @@ const killableMonsters: KillableMonster[] = [
 		aliases: Monsters.DagannothSupreme.aliases,
 		timeToFinish: Time.Minute * 1.9,
 		table: Monsters.DagannothSupreme,
-		emoji: '<:Pet_dagannoth_supreme:324127377066164245>',
+		emoji: '<:Pet_dagannoth_supreme:1588163878850797751>',
 		wildy: false,
 
 		difficultyRating: 5,
@@ -472,7 +472,7 @@ const killableMonsters: KillableMonster[] = [
 		aliases: Monsters.Sarachnis.aliases,
 		timeToFinish: Time.Minute * 1.63,
 		table: Monsters.Sarachnis,
-		emoji: '<:Sraracha:608231007803670529>',
+		emoji: '<:Sraracha:1588163983376908288>',
 		wildy: false,
 		difficultyRating: 5,
 		notifyDrops: resolveItems(['Sraracha', 'Jar of eyes']),
@@ -565,7 +565,7 @@ export const NightmareMonster: KillableMonster = {
 	aliases: ['nightmare', 'the nightmare'],
 	timeToFinish: Time.Minute * 20,
 	table: Monsters.GeneralGraardor,
-	emoji: '<:Little_nightmare:758149284952014928>',
+	emoji: '<:Little_nightmare:1588163986195488831>',
 	wildy: false,
 	difficultyRating: 7,
 	notifyDrops: resolveItems([
@@ -627,16 +627,16 @@ export const effectiveMonsters = [
 		name: 'Zalcano',
 		aliases: ['zalcano'],
 		id: EMonster.ZALCANO,
-		emoji: '<:Smolcano:604670895113633802>'
+		emoji: '<:Smolcano:1588163975172849785>'
 	},
 	{
 		id: 46_274,
 		name: 'Nex',
 		aliases: ['nex']
 	},
-	{ name: 'TzTok-Jad', aliases: ['jad'], id: 3127, emoji: '<:Tzrekjad:324127379188613121>' },
-	{ name: 'Mimic', aliases: ['mimic'], id: 23_184, emoji: '<:Tangleroot:324127378978635778>' },
-	{ name: 'Hespori', aliases: ['hespori'], id: 8583, emoji: '<:Casket:365003978678730772>' },
+	{ name: 'TzTok-Jad', aliases: ['jad'], id: 3127, emoji: '<:Tzrekjad:1588163938867089459>' },
+	{ name: 'Mimic', aliases: ['mimic'], id: 23_184, emoji: '<:Tangleroot:1588163935356592191>' },
+	{ name: 'Hespori', aliases: ['hespori'], id: 8583, emoji: '<:Casket:1588163798169030829>' },
 	{
 		name: "Phosani's Nightmare",
 		aliases: ['phosani', 'phosanis nightmare'],
@@ -669,14 +669,14 @@ const otherMonsters = [
 		name: 'Zalcano',
 		aliases: ['zalcano'],
 		id: EMonster.ZALCANO,
-		emoji: '<:Smolcano:604670895113633802>',
+		emoji: '<:Smolcano:1588163975172849785>',
 		link: '/miscellaneous/zalcano/'
 	},
 	{
 		name: 'Wintertodt',
 		aliases: ['wt', 'wintertodt', 'todt'],
 		id: -1,
-		emoji: '<:Phoenix:324127378223792129>',
+		emoji: '<:Phoenix:1588163912933843088>',
 		link: '/activities/wintertodt/'
 	},
 	{

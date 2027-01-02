@@ -92,7 +92,7 @@ export const runecraftTask: MinionTask = {
 			);
 			if (roll(droprate)) {
 				str +=
-					'\n**<:obis:787028036792614974> An enchantment guardian takes note of your prowess in runecrafting and elects to join you.**';
+					'\n**<:obis:1588163723288117381> An enchantment guardian takes note of your prowess in runecrafting and elects to join you.**';
 				loot.add('Obis');
 			}
 		}

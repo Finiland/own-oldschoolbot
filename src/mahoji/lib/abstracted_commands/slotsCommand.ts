@@ -20,22 +20,22 @@ const buttonsData: Button[] = [
 	{
 		name: 'Peky',
 		mod: (qty: number) => qty * 2,
-		emoji: '886284972263084133'
+		emoji: '1588164109936103466'
 	},
 	{
 		name: 'Wintertoad',
 		mod: (qty: number) => qty * 3,
-		emoji: '886284972141457439'
+		emoji: '1588164113320648956'
 	},
 	{
 		name: 'Flappy',
 		mod: (qty: number) => qty * 5,
-		emoji: '884799334737129513'
+		emoji: '1588164116810436709'
 	},
 	{
 		name: 'Smokey',
 		mod: (qty: number) => qty * 15,
-		emoji: '886284971914969149'
+		emoji: '1588164120572596337'
 	}
 ];
 

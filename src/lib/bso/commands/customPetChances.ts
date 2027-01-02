@@ -76,28 +76,28 @@ export function getCustomPetChances(cl: Bank, farmingLevel: number, herbloreXP: 
 	const gary = customPetRolls.gary;
 	const garyLastRate = gary.shades.length * gary.baseRate;
 	const adjustedEntries: [string, PetRoll][] = [
-		['Doug', adjusted('Doug', '<:doug:748892864813203591>', 'minute', globalDroprates.doug)],
+		['Doug', adjusted('Doug', '<:doug:1588163699862933736>', 'minute', globalDroprates.doug)],
 		['Zippy', adjusted('Zippy', BSOEmoji.Zippy, 'ferret catch', globalDroprates.zippyHunter)],
-		['Shelldon', adjusted('Shelldon', '<:shelldon:748496988407988244>', 'minute', globalDroprates.shelldon)],
-		['Remy', adjusted('Remy', '<:remy:748491189925183638>', 'minute', globalDroprates.remy)],
-		['Klik', adjusted('Klik', '<:klik:749945070932721676>', 'minute', customPetRolls.klik)],
-		['Wintertoad', adjustedTrip('Wintertoad', '<:wintertoad:749945071230779493>', customPetRolls.wintertoad)],
-		['Scruffy', adjusted('Scruffy', '<:scruffy:749945071146762301>', 'minute', globalDroprates.scruffy)],
-		['Zak', adjusted('Zak', '<:zak:751035589952012298>', 'minute', globalDroprates.zak)],
+		['Shelldon', adjusted('Shelldon', '<:shelldon:1588163703034093662>', 'minute', globalDroprates.shelldon)],
+		['Remy', adjusted('Remy', '<:remy:1588163706104057948>', 'minute', globalDroprates.remy)],
+		['Klik', adjusted('Klik', '<:klik:1588163709573009448>', 'minute', customPetRolls.klik)],
+		['Wintertoad', adjustedTrip('Wintertoad', '<:wintertoad:1588163712831717528>', customPetRolls.wintertoad)],
+		['Scruffy', adjusted('Scruffy', '<:scruffy:1588163715675455633>', 'minute', globalDroprates.scruffy)],
+		['Zak', adjusted('Zak', '<:zak:1588163720297840751>', 'minute', globalDroprates.zak)],
 		['Skipper', adjusted('Skipper', BSOEmoji.Skipper, 'minute', customPetRolls.skipper)],
 		['Takon', adjusted('Takon', '🦇', 'raid completion', globalDroprates.takon)],
-		['Obis', adjustedTrip('Obis', '<:obis:787028036792614974>', customPetRolls.obis)],
-		['Peky', adjustedTrip('Peky', '<:peky:787028037031559168>', customPetRolls.peky)],
+		['Obis', adjustedTrip('Obis', '<:obis:1588163723288117381>', customPetRolls.obis)],
+		['Peky', adjustedTrip('Peky', '<:peky:1588163726723252334>', customPetRolls.peky)],
 		[
 			'Plopper',
-			adjusted('Plopper', '<:plopper:787310793321349120>', 'single magic tree', {
+			adjusted('Plopper', '<:plopper:1588163729537765417>', 'single magic tree', {
 				...customPetRolls.plopper,
 				baseRate: plopperBaseRate(magicTree.petChance, farmingLevel, 1)
 			})
 		],
 		['Sandy', adjusted('Sandy', '🦎', 'gecko catch', globalDroprates.sandy)],
 		['Steve', adjusted('Steve', '🐉', 'raid completion', globalDroprates.steve)],
-		['Voidling', adjusted('Voidling', '<:Voidling:886284972380545034>', 'kill', globalDroprates.voidling)],
+		['Voidling', adjusted('Voidling', '<:Voidling:1588163732834484338>', 'kill', globalDroprates.voidling)],
 		[
 			'Gary',
 			{
@@ -117,7 +117,7 @@ export function getCustomPetChances(cl: Bank, farmingLevel: number, herbloreXP: 
 
 	const standardEntries: [string, PetRoll][] = [
 		['Lil Lamb', { emoji: BSOEmoji.LilLamb, base: Math.ceil(8000 / sampleTripMinutes), unit: '30-min alch trip' }],
-		['Harry', { emoji: '<:harry:749945071104819292>', base: 1600, unit: 'minute' }],
+		['Harry', { emoji: '<:harry:1588163736676606114>', base: 1600, unit: 'minute' }],
 		['Hammy', { emoji: BSOEmoji.Hammy, base: 140, unit: '51.53M sacrificed' }],
 		['Ori', { emoji: '🐲', base: 3000, unit: 'kill' }],
 		['Brock', { emoji: '🐍', base: 5500, unit: 'minute' }],
