@@ -1,6 +1,6 @@
 import { GLOBAL_BSO_XP_MULTIPLIER } from '@/lib/bso/bsoConstants.js';
 
-import { objectEntries, PerkTier, Time, UserError } from '@oldschoolgg/toolkit';
+import { Emoji, objectEntries, PerkTier, Time, UserError } from '@oldschoolgg/toolkit';
 import { randArrItem, randInt } from 'node-rng';
 import { Bank, convertLVLtoXP, convertXPtoLVL } from 'oldschooljs';
 import { describe, expect, test, vi } from 'vitest';
@@ -118,7 +118,7 @@ describe('MUser', () => {
 		const result = await user.addXP({ skillName: 'agility', amount: 1000 });
 		expect(user.skillsAsLevels.agility).toEqual(20);
 		const xpMultiplied = 1000 * GLOBAL_BSO_XP_MULTIPLIER;
-		expect(result).toEqual(`You received ${xpMultiplied.toLocaleString()} <:agility:630911040355565568> XP.
+		expect(result).toEqual(`You received ${xpMultiplied.toLocaleString()} ${Emoji.Agility} XP.
 **Congratulations! Your Agility level is now 20** 🎉`);
 		const xpAdded = await global.prisma!.xPGain.findMany({
 			where: {
